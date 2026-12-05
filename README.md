@@ -35,3 +35,19 @@ The chart shows the eight largest topics individually. The ranking includes ever
 
 Counts are by source file. Different implementations of the same problem can each count as a file.
 <!-- END TOPIC STATS -->
+
+## Push a solution from PowerShell
+
+Save your solution under `topics/<topic>/`, for example `topics/binary-search/B. New Problem.cpp`. From the repository root, run [Push-Solution.ps1](Push-Solution.ps1) on `main`.
+
+```powershell
+.\Push-Solution.ps1
+```
+
+The script commits your solution when exactly one source file is new or edited, syncs with `origin/main`, and pushes. If several solutions have changes, select one by its path from the repository root.
+
+```powershell
+.\Push-Solution.ps1 -Path 'topics/binary-search/B. New Problem.cpp'
+```
+
+Use `-Message 'Solve B. New Problem'` to set a custom commit message. GitHub Actions recounts the files after each push to `main` and updates the chart and ranking when they change.
