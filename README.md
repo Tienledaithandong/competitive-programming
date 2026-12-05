@@ -1,5 +1,6 @@
 # Competitive Programming
 
+<!-- BEGIN TOPIC STATS -->
 **371 C and C++ solution files across 19 topics.** Browse [topics](topics/) to find implementations by technique.
 
 ## Practice by topic
@@ -33,3 +34,4 @@ The chart shows the eight largest topics individually. The ranking includes ever
 | 19 | [Counting and combinatorics](topics/counting/) | 7 | 1.9% |
 
 Counts are by source file. Different implementations of the same problem can each count as a file.
+<!-- END TOPIC STATS -->
