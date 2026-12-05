@@ -1,43 +1,49 @@
 # Competitive Programming
 
-C and C++ solutions organized by the main technique used in the code. The collection includes Codeforces solutions and practice from other contests stored alongside them.
+C and C++ practice organized by platform and the main technique used in each solution.
+
+## Platforms
+
+| Platform | Solution files |
+| --- | ---: |
+| [AtCoder](atcoder/topics/) | 10 |
+| [ChuyenTinPro](chuyentinpro/topics/) | 1 |
+| [ClueOJ](clueoj/topics/) | 54 |
+| [Codeforces](codeforce/topics/) | 205 |
+| [CPPro](cppro/topics/) | 12 |
+| [CSES](cses/topics/) | 12 |
+| [HCMUT ICPC](hcmut%20icpc/topics/) | 5 |
+| [SPOJ](spoj/topics/) | 1 |
+| [USACO](usaco/topics/) | 1 |
+| [VNOI](vnoi/topics/) | 57 |
+| [Yosupo Library Checker](yosupo/topics/) | 13 |
+| **Total** | **371** |
 
 ## Topics
 
-| Topic | Source files |
-| --- | ---: |
-| [Binary search](topics/binary-search/) | 13 |
-| [Bit manipulation](topics/bit-manipulation/) | 13 |
-| [Brute force](topics/brute-force/) | 7 |
-| [Counting and combinatorics](topics/counting/) | 6 |
-| [Data structures](topics/data-structures/) | 6 |
-| [Disjoint set union](topics/disjoint-set-union/) | 7 |
-| [Dynamic programming](topics/dynamic-programming/) | 18 |
-| [Geometry and grids](topics/geometry/) | 4 |
-| [Graphs](topics/graphs/) | 10 |
-| [Greedy](topics/greedy/) | 27 |
-| [Hashing and frequency maps](topics/hashing/) | 3 |
-| [Implementation and simulation](topics/implementation/) | 22 |
-| [Math and number theory](topics/math/) | 17 |
-| [Prefix sums and difference arrays](topics/prefix-sums/) | 12 |
-| [Segment trees and Fenwick trees](topics/segment-trees-and-fenwick-trees/) | 3 |
-| [Sliding window and two pointers](topics/sliding-window/) | 4 |
-| [Sorting](topics/sorting/) | 6 |
-| [Strings](topics/strings/) | 16 |
-| [Trees](topics/trees/) | 11 |
+- **Binary search** — [ClueOJ](clueoj/topics/binary-search/), [Codeforces](codeforce/topics/binary-search/), [CPPro](cppro/topics/binary-search/), [CSES](cses/topics/binary-search/), [VNOI](vnoi/topics/binary-search/)
+- **Bit manipulation** — [Codeforces](codeforce/topics/bit-manipulation/)
+- **Brute force** — [ClueOJ](clueoj/topics/brute-force/), [Codeforces](codeforce/topics/brute-force/), [CSES](cses/topics/brute-force/), [VNOI](vnoi/topics/brute-force/)
+- **Counting and combinatorics** — [Codeforces](codeforce/topics/counting/), [VNOI](vnoi/topics/counting/)
+- **Data structures** — [AtCoder](atcoder/topics/data-structures/), [ClueOJ](clueoj/topics/data-structures/), [Codeforces](codeforce/topics/data-structures/), [VNOI](vnoi/topics/data-structures/), [Yosupo Library Checker](yosupo/topics/data-structures/)
+- **Disjoint set union** — [Codeforces](codeforce/topics/disjoint-set-union/), [VNOI](vnoi/topics/disjoint-set-union/), [Yosupo Library Checker](yosupo/topics/disjoint-set-union/)
+- **Dynamic programming** — [AtCoder](atcoder/topics/dynamic-programming/), [ClueOJ](clueoj/topics/dynamic-programming/), [Codeforces](codeforce/topics/dynamic-programming/), [CSES](cses/topics/dynamic-programming/), [VNOI](vnoi/topics/dynamic-programming/)
+- **Geometry and grids** — [AtCoder](atcoder/topics/geometry/), [ClueOJ](clueoj/topics/geometry/), [Codeforces](codeforce/topics/geometry/), [CPPro](cppro/topics/geometry/), [VNOI](vnoi/topics/geometry/)
+- **Graphs** — [Codeforces](codeforce/topics/graphs/), [CSES](cses/topics/graphs/), [SPOJ](spoj/topics/graphs/), [VNOI](vnoi/topics/graphs/)
+- **Greedy** — [AtCoder](atcoder/topics/greedy/), [Codeforces](codeforce/topics/greedy/), [CSES](cses/topics/greedy/), [HCMUT ICPC](hcmut%20icpc/topics/greedy/), [VNOI](vnoi/topics/greedy/)
+- **Hashing and frequency maps** — [ClueOJ](clueoj/topics/hashing/), [Codeforces](codeforce/topics/hashing/), [HCMUT ICPC](hcmut%20icpc/topics/hashing/), [VNOI](vnoi/topics/hashing/), [Yosupo Library Checker](yosupo/topics/hashing/)
+- **Implementation and simulation** — [ClueOJ](clueoj/topics/implementation/), [Codeforces](codeforce/topics/implementation/), [CPPro](cppro/topics/implementation/), [CSES](cses/topics/implementation/), [HCMUT ICPC](hcmut%20icpc/topics/implementation/), [VNOI](vnoi/topics/implementation/)
+- **Math and number theory** — [AtCoder](atcoder/topics/math/), [ClueOJ](clueoj/topics/math/), [Codeforces](codeforce/topics/math/), [CPPro](cppro/topics/math/), [HCMUT ICPC](hcmut%20icpc/topics/math/), [VNOI](vnoi/topics/math/)
+- **Prefix sums and difference arrays** — [AtCoder](atcoder/topics/prefix-sums/), [ChuyenTinPro](chuyentinpro/topics/prefix-sums/), [ClueOJ](clueoj/topics/prefix-sums/), [Codeforces](codeforce/topics/prefix-sums/), [VNOI](vnoi/topics/prefix-sums/), [Yosupo Library Checker](yosupo/topics/prefix-sums/)
+- **Segment trees and Fenwick trees** — [Codeforces](codeforce/topics/segment-trees-and-fenwick-trees/), [CPPro](cppro/topics/segment-trees-and-fenwick-trees/), [CSES](cses/topics/segment-trees-and-fenwick-trees/), [VNOI](vnoi/topics/segment-trees-and-fenwick-trees/), [Yosupo Library Checker](yosupo/topics/segment-trees-and-fenwick-trees/)
+- **Sliding window and two pointers** — [ClueOJ](clueoj/topics/sliding-window/), [Codeforces](codeforce/topics/sliding-window/), [VNOI](vnoi/topics/sliding-window/)
+- **Sorting** — [Codeforces](codeforce/topics/sorting/), [VNOI](vnoi/topics/sorting/)
+- **Strings** — [AtCoder](atcoder/topics/strings/), [Codeforces](codeforce/topics/strings/), [CPPro](cppro/topics/strings/), [HCMUT ICPC](hcmut%20icpc/topics/strings/), [VNOI](vnoi/topics/strings/), [Yosupo Library Checker](yosupo/topics/strings/)
+- **Trees** — [Codeforces](codeforce/topics/trees/), [CPPro](cppro/topics/trees/), [CSES](cses/topics/trees/), [USACO](usaco/topics/trees/)
 
-## Contest index
+## Contest indexes
 
-- **Codeforces 1125 Div. 3** — [a](topics/implementation/cf-1125-div-3/a.cpp), [b](topics/data-structures/cf-1125-div-3/b.cpp), [c](topics/hashing/cf-1125-div-3/c.cpp)
-- **Codeforces 1127 Div. 2** — [A](topics/implementation/cf-1127-div-2/A.cpp), [b](topics/dynamic-programming/cf-1127-div-2/b.cpp)
-- **Codeforces 1128 Div. 1 and Div. 2** — [a](topics/implementation/cf-1128-div-1-div-2/a.cpp), [b](topics/bit-manipulation/cf-1128-div-1-div-2/b.cpp)
-- **Codeforces 1131 Div. 3** — [A. Fraction and Six](topics/counting/cf-1131-div-3/A.%20Fraction%20and%20Six.cpp), [B. Stakes and Shapes](topics/greedy/cf-1131-div-3/B.%20Stakes%20and%20Shapes.cpp), [C. Math and Physics](topics/implementation/cf-1131-div-3/C.%20Math%20and%20Physics.cpp)
-- **Codeforces 1134 Div. 4** — [a](topics/sorting/cf-1134-div-4/a.cpp), [b](topics/greedy/cf-1134-div-4/b.cpp), [c](topics/sorting/cf-1134-div-4/c.cpp)
-- **Educational 194 Div. 2** — [C. Maximize XOR, Minimize Operations](topics/bit-manipulation/educational-194-div-2/C.%20Maximize%20XOR%2C%20Minimize%20Operations.cpp), [D. Signs of Prefix Sums](topics/implementation/educational-194-div-2/D.%20Signs%20of%20Prefix%20Sums.cpp)
-- **Educational 195 Div. 2** — [a](topics/math/educational-195-div-2/a.cpp), [b](topics/counting/educational-195-div-2/b.cpp), [c. subarrays](topics/prefix-sums/educational-195-div-2/c.%20subarrays.cpp), [d](topics/disjoint-set-union/educational-195-div-2/d.cpp)
-- **Miscellaneous contest** — [a](topics/math/misc-contest/a.cpp), [B - Topping](topics/brute-force/misc-contest/B%20-%20Topping.cpp), [C - Sort Subarray](topics/sorting/misc-contest/C%20-%20Sort%20Subarray.cpp), [D - Range Set Insertion Query](topics/prefix-sums/misc-contest/D%20-%20Range%20Set%20Insertion%20Query.cpp)
-- **HCMUT 310** — [a](topics/implementation/hcmut-310/a.cpp), [B](topics/strings/hcmut-310/B.cpp), [D. Chia het cho bay](topics/prefix-sums/hcmut-310/D.%20Chia%20het%20cho%20bay.cpp), [e. doan doi xung](topics/brute-force/hcmut-310/e.%20doan%20doi%20xung.cpp)
-- **HSG12 05** — [a](topics/strings/hsg12-05/a.cpp), [b](topics/math/hsg12-05/b.cpp), [c](topics/graphs/hsg12-05/c.cpp)
-- **OLP HCMUT 10 October 2026 CT** — [b](topics/prefix-sums/olp-hcmut-2026-10-10-ct/b.cpp)
-
-Each source is a standalone program. Some contest solutions use file input and output through `freopen`.
+- [Codeforces rounds and other contests in the Codeforces collection](codeforce/README.md#contest-index)
+- **AtCoder ABC480** — [a](atcoder/topics/geometry/abc480/a.cpp), [c](atcoder/topics/greedy/abc480/c.cpp), [d](atcoder/topics/prefix-sums/abc480/d.cpp), [b](atcoder/topics/strings/abc480/b.cpp)
+- **AtCoder ABC483** — [b](atcoder/topics/data-structures/abc483/b.cpp), [A](atcoder/topics/math/abc483/A.cpp)
+- **AtCoder ABC486** — [b. player substitution](atcoder/topics/data-structures/abc486/b.%20player%20substitution.cpp), [d. monsters](atcoder/topics/dynamic-programming/abc486/d.%20monsters.cpp), [c. skip lighting](atcoder/topics/greedy/abc486/c.%20skip%20lighting.cpp), [a. phonetic alphabet](atcoder/topics/strings/abc486/a.%20phonetic%20alphabet.cpp)

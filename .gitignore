@@ -1,4 +1,6 @@
-/local-archive/
+local-archive/
+/template/Competitive-Programming/
+/template/CSES-Solutions/
 *.exe
 *.o
 *.obj
