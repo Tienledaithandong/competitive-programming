@@ -1,7 +1,7 @@
 # Competitive Programming
 
 <!-- BEGIN TOPIC STATS -->
-**371 C and C++ solution files across 19 topics.** Browse [topics](topics/) to find implementations by technique.
+**371 solution files across 19 topics.** Browse [topics](topics/) to find implementations by technique.
 
 ## Practice by topic
 
